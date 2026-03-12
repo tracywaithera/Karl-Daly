@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karl Daly - Namara Branding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* CORE SETUP */
+        * { box-sizing: border-box; }
+        body {
+            background-color: #f1f5f9;
+            display: grid;
+            gap: 40px;
+            grid-template-columns: 1fr;
+            margin: 0;
+            min-height: 100vh;
+            padding: 40px 0;
+            place-items: center;
+        }
+
+        /* THEME: Brand Teal and Mint */
+        .slide-container {
+            align-items: flex-start;
+            background-color: #006666; /* Brand Teal */
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            font-family: 'Urbanist', sans-serif;
+            height: 720px;
+            justify-content: flex-start;
+            overflow: hidden;
+            padding: 60px 80px;
+            position: relative;
+            width: 1280px;
+            color: #ffffff;
+        }
+
+        /* LOGO - Bottom Right */
+        .brand-logo-fixed {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            z-index: 10;
+        }
+        .brand-logo-fixed img {
+            height: 70px;
+            width: auto;
+            display: block;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2 { 
+            font-size: 48px; 
+            font-weight: 700; 
+            margin: 0 0 10px 0; 
+            color: #66cccc; /* Mint Accent */
+            text-transform: uppercase;
+        }
+        h3 { 
+            font-size: 28px; 
+            color: #ffffff; 
+            margin: 0 0 20px 0; 
+            font-weight: 500;
+            border-bottom: 2px solid rgba(102, 204, 204, 0.3);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        p, li { font-size: 20px; line-height: 1.5; margin-bottom: 10px; }
+        .accent { color: #66cccc; }
+
+        /* LAYOUTS */
+        .content-area { flex-grow: 1; width: 100%; position: relative; z-index: 2; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        
+        /* SHAPES */
+        .triangle-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+            position: relative;
+        }
+        .triangle-svg {
+            width: 450px;
+            height: 400px;
+            fill: none;
+            stroke: #66cccc;
+            stroke-width: 4;
+        }
+        .triangle-label {
+            position: absolute;
+            background: #ffffff;
+            color: #006666;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 18px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 220px;
+        }
+
+        .circle-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+            position: relative;
+        }
+        .center-circle {
+            width: 180px;
+            height: 180px;
+            background: #66cccc;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #006666;
+            font-weight: 800;
+            text-align: center;
+            padding: 20px;
+            font-size: 20px;
+            z-index: 5;
+            box-shadow: 0 0 30px rgba(102, 204, 204, 0.4);
+        }
+        .orbit-item {
+            position: absolute;
+            background: rgba(255,255,255,0.1);
+            border: 2px solid #66cccc;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+
+        .box-list {
+            background: rgba(255,255,255,0.05);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid #66cccc;
+        }
+    </style>
+</head>
+<body>
+
+<!-- SLIDE 1: KARL DALY -->
+<div class="slide-container">
+    <div class="content-area">
+        <h1>KARL DALY</h1>
+        <h3>Director, Namara Financial Advisory</h3>
+        
+        <div style="margin-top: 60px;">
+            <div class="box-list">
+                <p><strong class="accent">Leadership Positioning:</strong><br>
+                Financial Planning | Wealth Management | Community Advisor /Mentor</p>
+                <div style="height: 40px;"></div>
+                <p><strong class="accent" style="font-size: 32px;">Brand Positioning:</strong><br>
+                <span style="font-size: 40px; font-weight: 700;">Trusted Financial Advisor</span></p>
+            </div>
+        </div>
+    </div>
+    <div class="brand-logo-fixed">
+        <img src="https://i.ibb.co/chscn0Jn/Namara-screen-2.png" alt="Namara Logo">
+    </div>
+</div>
+
+<!-- SLIDE 2: SOLUTIONS & EXPERTISE -->
+<div class="slide-container">
+    <div class="content-area">
+        <h3>Brand Solution:</h3>
+        <p style="font-size: 26px; font-weight: 500; font-style: italic; background: rgba(102, 204, 204, 0.1); padding: 20px; border-radius: 8px;">
+            “I help business owners, professionals and their families gain financial clarity and long-term security through strategic, structured, and disciplined financial planning.”
+        </p>
+
+        <div class="grid-2" style="margin-top: 30px;">
+            <div>
+                <p class="accent" style="font-weight: 700; text-transform: uppercase;">Expertise Areas</p>
+                <ul style="list-style: none; padding: 0;">
+                    <li>• Signature Expertise: Pensions</li>
+                    <li>• Financial Strategy & Structuring</li>
+                    <li>• Risk Management & Protection</li>
+                    <li>• Wealth Preservation</li>
+                    <li>• Business Financial Planning</li>
+                    <li>• Legacy & Succession Planning</li>
+                </ul>
+                
+                <p class="accent" style="font-weight: 700; text-transform: uppercase; margin-top: 20px;">🎯 Ideal Client</p>
+                <p style="font-size: 16px;">Karl is a strategic advisor for:<br>
+                • Business Owners • Professionals ie Engineers • C-Suite Executives • High-value decision makers</p>
+            </div>
+            <div class="box-list" style="background: rgba(255, 100, 100, 0.05); border-left-color: #ff6b6b;">
+                <p style="font-weight: 700; color: #ff6b6b;">Problems Karl Solves</p>
+                <ul style="list-style: none; padding: 0; font-size: 17px;">
+                    <li>📉 Tax inefficiency</li>
+                    <li>📊 Poor financial structuring</li>
+                    <li>🛡 Lack of wealth protection</li>
+                    <li>🏢 No clear exit strategy for businesses</li>
+                    <li>📜 Lack of succession or estate planning</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="brand-logo-fixed">
+        <img src="https://i.ibb.co/chscn0Jn/Namara-screen-2.png" alt="Namara Logo">
+    </div>
+</div>
+
+<!-- SLIDE 3: AUTHORITY TRIANGLE -->
+<div class="slide-container">
+    <div class="content-area">
+        <h2 style="text-align: center;">The Financial Advisor of Choice</h2>
+        <p style="text-align: center; font-size: 24px;" class="accent">Authority Triangle Strategy</p>
+
+        <div class="triangle-container">
+            <svg class="triangle-svg" viewBox="0 0 100 100">
+                <polygon points="50,15 90,85 10,85" />
+            </svg>
+            <!-- Vertex Labels -->
+            <div class="triangle-label" style="top: 0;">1. Trust acceleration<br><span style="font-weight:400; font-size: 14px;">Build trust</span></div>
+            <div class="triangle-label" style="bottom: 10px; left: -20px;">2. Visible expertise<br><span style="font-weight:400; font-size: 14px;">Be known and seen as an expert</span></div>
+            <div class="triangle-label" style="bottom: 10px; right: -20px;">3. Community embedded authority<br><span style="font-weight:400; font-size: 14px;">Presence builds credibility</span></div>
+        </div>
+        
+        <p style="text-align: center; font-style: italic; opacity: 0.8; margin-top: -20px;">Three pillars of authority</p>
+    </div>
+    <div class="brand-logo-fixed">
+        <img src="https://i.ibb.co/chscn0Jn/Namara-screen-2.png" alt="Namara Logo">
+    </div>
+</div>
+
+<!-- SLIDE 4: DIGITAL VISIBILITY -->
+<div class="slide-container">
+    <div class="content-area">
+        <h2 style="text-align: center;">Digital Visibility Strategy</h2>
+        <p style="text-align: center; font-size: 22px;">Consistent visibility build recognition and trust</p>
+
+        <div class="circle-container">
+            <div class="center-circle">Key Platforms</div>
+            
+            <!-- Orbiting Items -->
+            <div class="orbit-item" style="transform: translate(0, -160px);">LinkedIn – professional authority</div>
+            <div class="orbit-item" style="transform: translate(180px, -50px);">Facebook – community visibility</div>
+            <div class="orbit-item" style="transform: translate(-180px, -50px);">Emails – education/engagement</div>
+            <div class="orbit-item" style="transform: translate(0, 100px);">YouTube – financial education</div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 20px;">
+            <p class="accent" style="font-weight: 700;">Awareness • Education • Engagement</p>
+        </div>
+    </div>
+    <div class="brand-logo-fixed">
+        <img src="https://i.ibb.co/chscn0Jn/Namara-screen-2.png" alt="Namara Logo">
+    </div>
+</div>
+
+</body>
+</html>
